@@ -1,0 +1,3 @@
+/home/bob/source/orientator/build/CMakeFiles/orienter.dir
+/home/bob/source/orientator/build/CMakeFiles/edit_cache.dir
+/home/bob/source/orientator/build/CMakeFiles/rebuild_cache.dir

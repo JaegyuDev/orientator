@@ -1,0 +1,15 @@
+version: "3"
+
+tasks:
+  default:
+    deps: [build]
+  
+  run:
+    deps: [build]
+    cmds:
+      - ./build/orienter ./meshes/Dragonborn\ Sorcerer\ 4\ w\ Glaive.stl
+
+  build:
+    cmds:
+      - cmake -S . -B build
+      - cmake --build build
