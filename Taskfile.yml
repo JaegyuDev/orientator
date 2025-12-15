@@ -7,9 +7,10 @@ tasks:
   run:
     deps: [build]
     cmds:
-      - ./build/orienter ./meshes/Dragonborn\ Sorcerer\ 4\ w\ Glaive.stl
+      - ./build/orienter -t 6 -i ./meshes/ -o ./output/
 
   build:
     cmds:
       - cmake -S . -B build
       - cmake --build build
+ 

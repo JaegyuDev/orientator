@@ -10,7 +10,9 @@ find_package(Eigen3 REQUIRED)
 add_executable(orienter
     src/main.cpp
 )
-target_compile_options(orienter PRIVATE -O3)
+
+# if we get some weird bugs, disable this first.
+target_compile_options(orienter PRIVATE -Ofast)
 target_include_directories(orienter PRIVATE
     include
 )

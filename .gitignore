@@ -1,0 +1,31 @@
+# Build directory
+/build/
+
+# CMake-generated files (in case of in-source or stray generation)
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+build.ninja
+compile_commands.json
+
+# Built executable (only if ever produced outside build/)
+orienter
+
+# Generated output data
+/output/
+
+# Editor / OS artifacts
+.vscode/
+*.swp
+*.swo
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Common CMake build directories
+cmake-build-*/
+
+# Test meshes
+meshes/

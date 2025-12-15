@@ -1,7 +1,0 @@
-[
-{
-  "directory": "/home/bob/source/orientator/build",
-  "command": "/usr/bin/g++ -I/home/bob/source/orientator/include -isystem /usr/include/eigen3 -g -O3 -std=gnu++23 -o CMakeFiles/orienter.dir/src/main.cpp.o -c /home/bob/source/orientator/src/main.cpp",
-  "file": "/home/bob/source/orientator/src/main.cpp"
-}
-]
